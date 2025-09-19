@@ -3,7 +3,52 @@ primaryColor = "#3b82f6"
 backgroundColor = "#ffffff"
 secondaryBackgroundColor = "#f1f5f9"
 textColor = "#1e293b"
+font = "sans serif"
 
 [server]
 headless = true
 port = 8501
+# Complete unrestricted access for Serenity embedding
+enableCORS = true
+enableXsrfProtection = false
+enableStaticServing = true
+enableWebsocketCompression = true
+# Allow ALL origins - no restrictions for enterprise software
+allowedOrigins = ["*"]
+maxUploadSize = 1000
+maxMessageSize = 1000
+serverAddress = "0.0.0.0"
+# Disable frame options completely for corporate embedding
+allowFraming = true
+
+[browser]
+# Disable all usage tracking for enterprise
+gatherUsageStats = false
+serverPort = 8501
+
+[client]
+# Enhanced compatibility for enterprise embedding
+showErrorDetails = false
+toolbarMode = "minimal"
+# Disable CORS checking completely
+caching = true
+
+[runner]
+# Maximum compatibility for enterprise systems
+fastReruns = true
+enforceSerializableSessionState = false
+magicEnabled = true
+
+[logger]
+# Minimal logging for corporate environment
+level = "error"
+enableLogging = false
+
+[global]
+# Enterprise production settings - no restrictions
+developmentMode = false
+showWarningOnDirectExecution = false
+suppressDeprecationWarnings = true
+maxCachedMessageAge = 10
+# Disable all security warnings for corporate embedding
+disableWatchdogWarning = true
